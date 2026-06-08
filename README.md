@@ -12,3 +12,10 @@ on execute la commande composer require --dev phpunit/phpunit ^9
 ## creation de la fonction Math.php
 
 ![alt text](image-4.png)
+
+## On crée le fichier de test Mathtest.php et on lance le test
+
+![alt text](image-5.png)
+![alt text](image-6.png)
+
+On obtient bien que le test a réussi

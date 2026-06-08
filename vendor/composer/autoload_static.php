@@ -19,8 +19,12 @@ class ComposerStaticInit14153d5e1fa1d9c97ac6ec8b5f1f01ca
         'D' => 
         array (
             'Doctrine\\Instantiator\\' => 22,
-            'Dell\\TestUnitairePhpDebutant\\' => 29,
             'DeepCopy\\' => 9,
+        ),
+        'A' => 
+        array (
+            'App\\Tests\\' => 10,
+            'App\\' => 4,
         ),
     );
 
@@ -33,13 +37,17 @@ class ComposerStaticInit14153d5e1fa1d9c97ac6ec8b5f1f01ca
         array (
             0 => __DIR__ . '/..' . '/doctrine/instantiator/src/Doctrine/Instantiator',
         ),
-        'Dell\\TestUnitairePhpDebutant\\' => 
-        array (
-            0 => __DIR__ . '/../..' . '/src',
-        ),
         'DeepCopy\\' => 
         array (
             0 => __DIR__ . '/..' . '/myclabs/deep-copy/src/DeepCopy',
+        ),
+        'App\\Tests\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/tests',
+        ),
+        'App\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/src',
         ),
     );
 
