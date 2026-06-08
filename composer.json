@@ -11,5 +11,7 @@
             "email": "namasse.medamine@laplateforme.io"
         }
     ],
-    "require": {}
+    "require-dev": {
+        "phpunit/phpunit": "^9"
+    }
 }
