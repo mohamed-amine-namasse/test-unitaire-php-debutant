@@ -19,3 +19,12 @@ on execute la commande composer require --dev phpunit/phpunit ^9
 ![alt text](image-6.png)
 
 On obtient bien que le test a réussi
+
+## On modifie la fonction pour faire échouer le test
+
+![alt text](image-7.png)
+![alt text](image-8.png)
+
+## On recorrige l'erreur et on voit que le test passe
+
+![alt text](image-9.png)
