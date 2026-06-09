@@ -5,10 +5,8 @@
       "App\\": "src/"
     }
   },
-  "autoload-dev": {
-    "psr-4": {
-      "App\\Tests\\": "tests/"
-    }
+  "scripts": {
+    "test": "phpunit tests/"
   },
   "authors": [
     {
